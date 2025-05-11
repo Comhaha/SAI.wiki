@@ -17,3 +17,5 @@
 ![API 명세서](uploads/5fdbef1b691bf64fd0c1f9acfdc263c6/image.png){width=1468 height=824}
 
 ![ERD](uploads/b25d73d3d9c65fd1369ac4b61c47d0dd/image.png)
+
+![icon192](uploads/a1754d0a91b9c80ddc92d37114703c71/icon192.png)
