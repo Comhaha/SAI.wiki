@@ -15,3 +15,5 @@
 ![시스템_아키텍처](uploads/f4c4ef8fdbc0ef323a034dd45d7cd662/시스템_아키텍처.png)
 
 ![API 명세서](uploads/5fdbef1b691bf64fd0c1f9acfdc263c6/image.png){width=1468 height=824}
+
+![ERD](uploads/b25d73d3d9c65fd1369ac4b61c47d0dd/image.png)
