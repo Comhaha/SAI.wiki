@@ -12,3 +12,4 @@
 
 ![조혜정](uploads/72da216584bd09d0c07c74f2fb186c16/조혜정.png)
 
+![시스템_아키텍처](uploads/f4c4ef8fdbc0ef323a034dd45d7cd662/시스템_아키텍처.png)
