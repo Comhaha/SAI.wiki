@@ -1,5 +1,7 @@
 ![스플래시](uploads/1158c1d86fd8f9aa5db790cc2160a5a8/스플래시.png)
 
+![스플래시_로고_바꾼ver](uploads/136ab697f8e86a4bf4d8bd7b0484de54/스플래시_로고_바꾼ver.png)
+
 ![도승국](uploads/67548002f143ad004f061e3d9def8fb2/도승국.png)
 
 ![박재영](uploads/1cd61ace7afbc6dbe7938376030633fe/박재영.png)
