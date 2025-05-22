@@ -27,3 +27,7 @@
 ![추론차트](uploads/255b93931f90dd2682df550283972cde/추론차트.gif)
 
 ![전체_가이드_gif](uploads/7fd00165e8eb9bdc87d42dc44cd6bd01/전체_가이드_gif.gif)
+
+![자율프로젝트_기술설명](uploads/4d8ac409b7820af96324ba68bccc8b81/자율프로젝트_기술설명.jpg)
+
+![자율프로젝트_최종발표](uploads/db1f1801a131d82a33aedb8b54addeb0/자율프로젝트_최종발표.jpg)
