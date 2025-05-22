@@ -14,10 +14,16 @@
 
 ![조혜정](uploads/72da216584bd09d0c07c74f2fb186c16/조혜정.png)
 
-![시스템_아키텍처](uploads/f4c4ef8fdbc0ef323a034dd45d7cd662/시스템_아키텍처.png)
+![시스템 아키텍쳐](uploads/5ed9f4335e896c6d611bc5199bbf0022/image__6_.png)
 
 ![API 명세서](uploads/5fdbef1b691bf64fd0c1f9acfdc263c6/image.png){width=1468 height=824}
 
 ![ERD](uploads/b25d73d3d9c65fd1369ac4b61c47d0dd/image.png)
 
 ![icon192](uploads/a1754d0a91b9c80ddc92d37114703c71/icon192.png)
+
+![노션_export](uploads/ebe231fb9091e8b21b0d5ad9c78836fd/노션_export.gif)
+
+![추론차트](uploads/255b93931f90dd2682df550283972cde/추론차트.gif)
+
+![전체_가이드_gif](uploads/7fd00165e8eb9bdc87d42dc44cd6bd01/전체_가이드_gif.gif)
