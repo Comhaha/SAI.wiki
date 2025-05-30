@@ -32,4 +32,4 @@
 
 ![자율프로젝트_최종발표](uploads/db1f1801a131d82a33aedb8b54addeb0/자율프로젝트_최종발표.jpg)
 
-![1920_1080_ver](uploads/3bcd579141612f811c590dc34ce62f05/1920_1080_ver.png)
+![1920_1080_ver__1_](uploads/6ca86df59c9883aa4ec0d7842de821a6/1920_1080_ver__1_.png)
