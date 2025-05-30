@@ -33,3 +33,5 @@
 ![자율프로젝트_최종발표](uploads/db1f1801a131d82a33aedb8b54addeb0/자율프로젝트_최종발표.jpg)
 
 ![1920_1080_ver__1_](uploads/6ca86df59c9883aa4ec0d7842de821a6/1920_1080_ver__1_.png)
+
+![역할분담](uploads/669e161633a410171f1cee4b2e1c22be/역할분담.jpg)
