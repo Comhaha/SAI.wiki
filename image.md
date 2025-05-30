@@ -32,6 +32,8 @@
 
 ![자율프로젝트_최종발표](uploads/db1f1801a131d82a33aedb8b54addeb0/자율프로젝트_최종발표.jpg)
 
-![화면설계서](uploads/a75912d77c3294adb49049475234fefb/화면설계서.webp)
+![화면설계서1](uploads/29f971cddc7fcff97fd9b0b9a64f22b9/화면설계서1.webp)
+
+![화면설계서2](uploads/3e038f0abfeed60fbf503280aa78ad9a/화면설계서2.webp)
 
 ![역할분담](uploads/669e161633a410171f1cee4b2e1c22be/역할분담.jpg)
