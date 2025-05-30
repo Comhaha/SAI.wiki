@@ -31,3 +31,5 @@
 ![자율프로젝트_기술설명](uploads/4d8ac409b7820af96324ba68bccc8b81/자율프로젝트_기술설명.jpg)
 
 ![자율프로젝트_최종발표](uploads/db1f1801a131d82a33aedb8b54addeb0/자율프로젝트_최종발표.jpg)
+
+![1920_1080_ver](uploads/3bcd579141612f811c590dc34ce62f05/1920_1080_ver.png)
